@@ -43,8 +43,7 @@ _, top_name, top_score = top_student
 print(f"Top Python: {top_name} - {top_score}")
 
 
-
-#d Thêm môn mới `"database"` vào `courses` (dùng set) và gán tạm điểm `database = 0` cho tất cả sinh viên trong `scores`
+# d Thêm môn mới `"database"` vào `courses` (dùng set) và gán tạm điểm `database = 0` cho tất cả sinh viên trong `scores`
 courses.add("database")
 
 for student_id in scores:

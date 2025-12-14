@@ -70,7 +70,7 @@ for k in range(1, 2 * n, 2):
 print("Giá trị S =", S)
 
 
-#Bai 3: Thao tác chuỗi
+# Bai 3: Thao tác chuỗi
 s = input("Nhập câu: ")
 
 s = s.lower().strip()
@@ -78,8 +78,8 @@ s = s.lower().strip()
 words = s.split()
 s = " ".join(words)
 
-s = s.rstrip('. ')
-s += '.'
+s = s.rstrip(". ")
+s += "."
 
 if len(s) > 0:
     s = s[0].upper() + s[1:]
